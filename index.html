@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Nexus Digital — Solusi Pengembangan Produk Digital & SaaS Modern</title>
+  <meta name="description" content="Tingkatkan performa bisnis Anda dengan solusi landing page, website kilat, dan aplikasi digital berkualitas tinggi dari Nexus Digital.">
+  <meta name="keywords" content="landing page, web development, desain UI/UX, SaaS, digital agency, aplikasi web">
+  <meta name="author" content="Nexus Digital Studio">
+
+  <!-- Open Graph / Meta Sosial -->
+  <meta property="og:title" content="Nexus Digital — Solusi Pengembangan Produk Digital Modern">
+  <meta property="og:description" content="Bangun produk digital impian dengan kecepatan tinggi dan visual premium.">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts: Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="styles/main.css">
+  <link rel="stylesheet" href="styles/components.css">
+  <link rel="stylesheet" href="styles/sections.css">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       HEADER & NAVIGATION BAR
+       ========================================================================== -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-container">
+      <a href="#hero" class="brand-logo" aria-label="Nexus Digital Home">
+        <div class="brand-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+            <polyline points="2 17 12 22 22 17"></polyline>
+            <polyline points="2 12 12 17 22 12"></polyline>
+          </svg>
+        </div>
+        <span>Nexus<span class="accent">.</span></span>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="nav-menu" aria-label="Menu Utama">
+        <a href="#hero" class="nav-link active">Beranda</a>
+        <a href="#gallery" class="nav-link">Portofolio</a>
+        <a href="#testimoni" class="nav-link">Testimoni</a>
+        <a href="#pricing" class="nav-link">Harga</a>
+        <a href="#cta" class="nav-link">Kontak</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="https://wa.me/6285743704024?text=Halo%20Nexus%20Digital,%20saya%20ingin%20konsultasi%20mengenai%20layanan%20pembuatan%20website" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+          Konsultasi Sekarang
+          <svg class="arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M5 12h14M12 5l7 7-7 7"/>
+          </svg>
+        </a>
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Buka Menu Navigasi">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer">
+      <a href="#hero" class="nav-link">Beranda</a>
+      <a href="#gallery" class="nav-link">Portofolio</a>
+      <a href="#testimoni" class="nav-link">Testimoni</a>
+      <a href="#pricing" class="nav-link">Paket Harga</a>
+      <a href="#cta" class="nav-link">Hubungi Kami</a>
+      <a href="https://wa.me/6285743704024?text=Halo%20Nexus%20Digital,%20saya%20ingin%20konsultasi%20mengenai%20layanan%20pembuatan%20website" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block" style="margin-top: 12px;">Konsultasi Sekarang</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==========================================================================
+         HERO SECTION
+         ========================================================================== -->
+    <section class="section hero-section" id="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <div class="hero-pill">
+              <span class="hero-pill-pulse"></span>
+              Agensi Digital &amp; Solusi SaaS Terdepan
+            </div>
+
+            <h1 class="hero-title">
+              Wujudkan Produk Digital Impian dengan <span class="highlight">Kecepatan &amp; Kualitas</span> Tertinggi.
+            </h1>
+
+            <p class="hero-subtitle">
+              Kami membantu startup dan perusahaan membangun landing page berkonversi tinggi, aplikasi web modern, serta pengalaman digital yang memikat pelanggan Anda.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#cta" class="btn btn-primary btn-lg">
+                Konsultasi Proyek Gratis
+                <svg class="arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+              </a>
+              <a href="#gallery" class="btn btn-outline btn-lg">
+                Lihat Portofolio
+              </a>
+            </div>
+
+            <!-- Social Proof -->
+            <div class="hero-social-proof">
+              <div class="avatar-group">
+                <div class="avatar-circle avatar-1">DA</div>
+                <div class="avatar-circle avatar-2">RN</div>
+                <div class="avatar-circle avatar-3">BW</div>
+                <div class="avatar-circle avatar-4">+5k</div>
+              </div>
+              <div class="proof-text">
+                <div class="rating-stars" style="margin-bottom: 2px;">
+                  <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                </div>
+                <strong>Nilai 4.9 / 5.0</strong> dari 500+ pemilik bisnis &amp; founder.
+              </div>
+            </div>
+          </div>
+
+          <!-- Hero Mockup Visual -->
+          <div class="hero-visual">
+            <!-- Floating Badge Top Right -->
+            <div class="hero-floating-badge floating-1">
+              <div class="badge-icon-box" style="background-color: #ecfdf5; color: #10b981;">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline>
+                  <polyline points="17 6 23 6 23 12"></polyline>
+                </svg>
+              </div>
+              <div>
+                <span style="font-size: 11px; color: #64748b; display: block;">Tingkat Konversi</span>
+                <strong style="font-size: 14px; color: #0f172a;">+185% Naik</strong>
+              </div>
+            </div>
+
+            <div class="hero-card-main">
+              <div class="mockup-header">
+                <div class="mockup-dots">
+                  <div class="mockup-dot dot-red"></div>
+                  <div class="mockup-dot dot-yellow"></div>
+                  <div class="mockup-dot dot-green"></div>
+                </div>
+                <span style="font-size: 12px; font-weight: 600; color: #64748b;">nexus-analytics-v3.dashboard</span>
+                <div style="width: 28px;"></div>
+              </div>
+
+              <div class="mockup-stats-grid">
+                <div class="stat-box">
+                  <div class="stat-label">Total Pengunjung</div>
+                  <div class="stat-value">248,920</div>
+                  <div class="stat-growth">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="18 15 12 9 6 15"></polyline></svg>
+                    +24.5% bln ini
+                  </div>
+                </div>
+                <div class="stat-box">
+                  <div class="stat-label">Pendapatan Bersih</div>
+                  <div class="stat-value">Rp 1.42 M</div>
+                  <div class="stat-growth">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="18 15 12 9 6 15"></polyline></svg>
+                    +38.2% vs target
+                  </div>
+                </div>
+              </div>
+
+              <!-- Interactive Chart Visual -->
+              <div class="mockup-chart-placeholder">
+                <div class="chart-bar" style="height: 35%;"></div>
+                <div class="chart-bar" style="height: 55%;"></div>
+                <div class="chart-bar" style="height: 45%;"></div>
+                <div class="chart-bar" style="height: 70%;"></div>
+                <div class="chart-bar" style="height: 60%;"></div>
+                <div class="chart-bar" style="height: 85%;"></div>
+                <div class="chart-bar" style="height: 75%;"></div>
+                <div class="chart-bar" style="height: 98%;"></div>
+              </div>
+            </div>
+
+            <!-- Floating Badge Bottom Left -->
+            <div class="hero-floating-badge floating-2">
+              <div class="badge-icon-box" style="background-color: #eff6ff; color: #2563eb;">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                </svg>
+              </div>
+              <div>
+                <span style="font-size: 11px; color: #64748b; display: block;">Performa Uptime</span>
+                <strong style="font-size: 14px; color: #0f172a;">99.98% SLA</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         GALLERY / PORTFOLIO SECTION
+         ========================================================================== -->
+    <section class="section section-subtle" id="gallery">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Portofolio Pilihan</span>
+          <h2 class="section-title">Karya &amp; Solusi Digital Terbaik</h2>
+          <p class="section-desc">
+            Jelajahi berbagai proyek nyata yang telah kami rancang untuk meningkatkan nilai brand dan skala bisnis klien kami di berbagai industri.
+          </p>
+        </div>
+
+        <!-- Filter Tabs -->
+        <div class="gallery-filters" role="tablist">
+          <button class="filter-btn active" data-filter="all">Semua Kategori</button>
+          <button class="filter-btn" data-filter="webapp">Web App / SaaS</button>
+          <button class="filter-btn" data-filter="mobile">Aplikasi Mobile</button>
+          <button class="filter-btn" data-filter="ecommerce">E-Commerce</button>
+          <button class="filter-btn" data-filter="branding">Branding &amp; UI</button>
+        </div>
+
+        <!-- Gallery Grid -->
+        <div class="gallery-grid">
+          <!-- Item 1 -->
+          <div class="gallery-item" 
+               data-category="webapp"
+               data-title="Apex Cloud Analytics Dashboard"
+               data-category-label="Web App / SaaS"
+               data-desc="Platform analitik bisnis SaaS real-time yang memproses jutaan event harian dengan UI intuitif dan performa tinggi."
+               data-src="assets/gallery-1.svg">
+            <div class="gallery-thumb">
+              <img src="assets/gallery-1.svg" alt="Apex Cloud Analytics Dashboard Preview" loading="lazy">
+              <div class="gallery-overlay">
+                <span class="gallery-overlay-btn">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+                  Lihat Detail
+                </span>
+              </div>
+            </div>
+            <div class="gallery-info">
+              <div class="gallery-meta">
+                <span class="gallery-cat">Web App / SaaS</span>
+                <span class="badge badge-primary">2026</span>
+              </div>
+              <h3 class="gallery-title">Apex Cloud Analytics Dashboard</h3>
+            </div>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="gallery-item" 
+               data-category="mobile"
+               data-title="Zenith FinTech Mobile Banking"
+               data-category-label="Aplikasi Mobile"
+               data-desc="Aplikasi dompet digital & investasi multi-aset dengan integrasi biometric security dan transfer instan."
+               data-src="assets/gallery-2.svg">
+            <div class="gallery-thumb">
+              <img src="assets/gallery-2.svg" alt="Zenith FinTech Mobile Banking Preview" loading="lazy">
+              <div class="gallery-overlay">
+                <span class="gallery-overlay-btn">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+                  Lihat Detail
+                </span>
+              </div>
+            </div>
+            <div class="gallery-info">
+              <div class="gallery-meta">
+                <span class="gallery-cat">Aplikasi Mobile</span>
+                <span class="badge badge-primary">iOS &amp; Android</span>
+              </div>
+              <h3 class="gallery-title">Zenith FinTech Mobile Banking</h3>
+            </div>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="gallery-item" 
+               data-category="ecommerce"
+               data-title="Nova Modern Fashion Marketplace"
+               data-category-label="E-Commerce"
+               data-desc="Platform e-commerce fesyen modern dengan sistem checkout 1-klik, integrasi payment gateway lokal dan manajemen stok otomatis."
+               data-src="assets/gallery-3.svg">
+            <div class="gallery-thumb">
+              <img src="assets/gallery-3.svg" alt="Nova Modern Fashion Marketplace Preview" loading="lazy">
+              <div class="gallery-overlay">
+                <span class="gallery-overlay-btn">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+                  Lihat Detail
+                </span>
+              </div>
+            </div>
+            <div class="gallery-info">
+              <div class="gallery-meta">
+                <span class="gallery-cat">E-Commerce</span>
+                <span class="badge badge-primary">Web Store</span>
+              </div>
+              <h3 class="gallery-title">Nova Modern Fashion Marketplace</h3>
+            </div>
+          </div>
+
+          <!-- Item 4 -->
+          <div class="gallery-item" 
+               data-category="branding"
+               data-title="Orion Brand Identity &amp; System"
+               data-category-label="Branding &amp; UI"
+               data-desc="Penyusunan panduan visual komprehensif, desain logo geometris, tipografi display, dan design tokens untuk brand teknologi global."
+               data-src="assets/gallery-4.svg">
+            <div class="gallery-thumb">
+              <img src="assets/gallery-4.svg" alt="Orion Brand Identity Preview" loading="lazy">
+              <div class="gallery-overlay">
+                <span class="gallery-overlay-btn">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+                  Lihat Detail
+                </span>
+              </div>
+            </div>
+            <div class="gallery-info">
+              <div class="gallery-meta">
+                <span class="gallery-cat">Branding &amp; UI</span>
+                <span class="badge badge-primary">Visual System</span>
+              </div>
+              <h3 class="gallery-title">Orion Brand Identity &amp; System</h3>
+            </div>
+          </div>
+
+          <!-- Item 5 -->
+          <div class="gallery-item" 
+               data-category="webapp"
+               data-title="Synapse AI Creative Generator"
+               data-category-label="Web App / SaaS"
+               data-desc="Aplikasi web bertenaga AI untuk generasi aset visual dan copywriting instan bagi tim pemasaran modern."
+               data-src="assets/gallery-5.svg">
+            <div class="gallery-thumb">
+              <img src="assets/gallery-5.svg" alt="Synapse AI Creative Preview" loading="lazy">
+              <div class="gallery-overlay">
+                <span class="gallery-overlay-btn">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+                  Lihat Detail
+                </span>
+              </div>
+            </div>
+            <div class="gallery-info">
+              <div class="gallery-meta">
+                <span class="gallery-cat">Web App / SaaS</span>
+                <span class="badge badge-primary">AI Powered</span>
+              </div>
+              <h3 class="gallery-title">Synapse AI Creative Generator</h3>
+            </div>
+          </div>
+
+          <!-- Item 6 -->
+          <div class="gallery-item" 
+               data-category="webapp"
+               data-title="CloudTeam Collaboration Suite"
+               data-category-label="Web App / SaaS"
+               data-desc="Workspace manajemen sprint dan kolaborasi agile tim jarak jauh (remote team) dengan update real-time via WebSocket."
+               data-src="assets/gallery-6.svg">
+            <div class="gallery-thumb">
+              <img src="assets/gallery-6.svg" alt="CloudTeam Collaboration Suite Preview" loading="lazy">
+              <div class="gallery-overlay">
+                <span class="gallery-overlay-btn">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+                  Lihat Detail
+                </span>
+              </div>
+            </div>
+            <div class="gallery-info">
+              <div class="gallery-meta">
+                <span class="gallery-cat">Web App / SaaS</span>
+                <span class="badge badge-primary">Real-time</span>
+              </div>
+              <h3 class="gallery-title">CloudTeam Collaboration Suite</h3>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         TESTIMONIALS SECTION
+         ========================================================================== -->
+    <section class="section" id="testimoni">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Ulasan Klien</span>
+          <h2 class="section-title">Cerita Sukses dari Kemitraan Kami</h2>
+          <p class="section-desc">
+            Kepuasan klien adalah tolok ukur utama keberhasilan kami. Simak pengalaman langsung mereka bekerja sama dengan Nexus Digital.
+          </p>
+        </div>
+
+        <div class="testimonials-grid">
+          <!-- Testimonial 1 -->
+          <div class="card card-hover testimonial-card">
+            <div>
+              <div class="testimonial-header">
+                <div class="rating-stars">
+                  <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                </div>
+                <div class="quote-icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+                  </svg>
+                </div>
+              </div>
+              <p class="testimonial-quote">
+                "Kerja sama dengan tim Nexus Digital adalah keputusan terbaik kami tahun ini. Landing page baru berhasil mendongkrak rasio konversi pendaftaran sebesar 185% dalam 3 minggu pertama peluncuran!"
+              </p>
+            </div>
+            <div class="testimonial-author">
+              <img src="assets/avatar-1.svg" alt="Dharma Kusuma" class="author-avatar" loading="lazy">
+              <div>
+                <div class="author-name">Dharma Kusuma</div>
+                <div class="author-role">Founder &amp; CEO, PayFlow Nusantara</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 2 -->
+          <div class="card card-hover testimonial-card">
+            <div>
+              <div class="testimonial-header">
+                <div class="rating-stars">
+                  <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                </div>
+                <div class="quote-icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+                  </svg>
+                </div>
+              </div>
+              <p class="testimonial-quote">
+                "Kualitas kode sangat bersih dan rapi, waktu loading sangat kilat di mobile. Komunikasi tim sangat responsif dan selalu memberikan solusi melebihi ekspektasi desain kami."
+              </p>
+            </div>
+            <div class="testimonial-author">
+              <img src="assets/avatar-2.svg" alt="Rania Salsabila" class="author-avatar" loading="lazy">
+              <div>
+                <div class="author-name">Rania Salsabila</div>
+                <div class="author-role">Head of Product, Modis Lifestyle</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 3 -->
+          <div class="card card-hover testimonial-card">
+            <div>
+              <div class="testimonial-header">
+                <div class="rating-stars">
+                  <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                </div>
+                <div class="quote-icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+                  </svg>
+                </div>
+              </div>
+              <p class="testimonial-quote">
+                "Arsitektur modern dan kecepatan eksekusi Nexus Digital membantu kami merilis SaaS MVP ke pasar 2 bulan lebih cepat dari jadwal semula. Sangat direkomendasikan untuk tech founder!"
+              </p>
+            </div>
+            <div class="testimonial-author">
+              <img src="assets/avatar-3.svg" alt="Budi Wicaksono" class="author-avatar" loading="lazy">
+              <div>
+                <div class="author-name">Budi Wicaksono</div>
+                <div class="author-role">CTO &amp; Co-Founder, CloudTeam Asia</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         PRICING SECTION
+         ========================================================================== -->
+    <section class="section section-subtle" id="pricing">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Paket &amp; Investasi</span>
+          <h2 class="section-title">Pilihan Harga Sesuai Kebutuhan Anda</h2>
+          <p class="section-desc">
+            Transparan tanpa biaya tersembunyi. Dapatkan hasil maksimal untuk skala bisnis Anda sekarang.
+          </p>
+        </div>
+
+        <!-- Billing Switch -->
+        <div class="pricing-switch-wrapper">
+          <span class="pricing-switch-label active" id="label-monthly">Bayar Bulanan</span>
+          <label class="switch" aria-label="Toggle Billing Bulanan atau Tahunan">
+            <input type="checkbox" id="billing-toggle">
+            <span class="slider"></span>
+          </label>
+          <span class="pricing-switch-label" id="label-annually">
+            Bayar Tahunan <span class="badge badge-accent" style="margin-left: 4px;">Hemat 20%</span>
+          </span>
+        </div>
+
+        <!-- Pricing Cards Grid -->
+        <div class="pricing-grid">
+          <!-- Starter Plan -->
+          <div class="pricing-card">
+            <div>
+              <h3 class="pricing-plan-name">Starter</h3>
+              <p class="pricing-plan-desc">Solusi tepat untuk landing page kilat, portofolio profesional, atau peluncuran produk baru.</p>
+
+              <div class="pricing-price-box">
+                <span class="pricing-currency">Rp</span>
+                <span class="pricing-amount" id="price-starter">199rb</span>
+                <span class="pricing-period">/bulan</span>
+              </div>
+
+              <ul class="pricing-features-list">
+                <li class="feature-item">
+                  <svg class="feature-icon check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  1 Landing Page Responsif (Single Page)
+                </li>
+                <li class="feature-item">
+                  <svg class="feature-icon check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Optimasi SEO &amp; Loading Speed Kilat
+                </li>
+                <li class="feature-item">
+                  <svg class="feature-icon check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Integrasi Formulir Kontak &amp; WhatsApp
+                </li>
+                <li class="feature-item">
+                  <svg class="feature-icon check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Revisi Desain hingga 2x
+                </li>
+                <li class="feature-item disabled">
+                  <svg class="feature-icon cross" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                  Integrasi Database &amp; API Kustom
+                </li>
+                <li class="feature-item disabled">
+                  <svg class="feature-icon cross" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                  Dedicated Support 24/7
+                </li>
+              </ul>
+            </div>
+
+            <a href="#cta" class="btn btn-outline btn-block">Pilih Paket Starter</a>
+          </div>
+
+          <!-- Professional Plan (Featured) -->
+          <div class="pricing-card featured">
+            <div class="pricing-ribbon">Paling Populer</div>
+            <div>
+              <h3 class="pricing-plan-name">Professional</h3>
+              <p class="pricing-plan-desc">Pilihan terbaik untuk startup, agensi, dan bisnis yang ingin konversi penjualan maksimal.</p>
+
+              <div class="pricing-price-box">
+                <span class="pricing-currency">Rp</span>
+                <span class="pricing-amount" id="price-pro">499rb</span>
+                <span class="pricing-period">/bulan</span>
+              </div>
+
+              <ul class="pricing-features-list">
+                <li class="feature-item">
+                  <svg class="feature-icon check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Semua Fitur di Paket Starter
+                </li>
+                <li class="feature-item">
+                  <svg class="feature-icon check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Desain UI/UX Kustom Berstandar Figma
+                </li>
+                <li class="feature-item">
+                  <svg class="feature-icon check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Animasi Interaktif &amp; Micro-interactions
+                </li>
+                <li class="feature-item">
+                  <svg class="feature-icon check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Integrasi Google Analytics &amp; Pixel Meta
+                </li>
+                <li class="feature-item">
+                  <svg class="feature-icon check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Revisi Desain Tanpa Batas
+                </li>
+                <li class="feature-item disabled">
+                  <svg class="feature-icon cross" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                  Dedicated Support 24/7
+                </li>
+              </ul>
+            </div>
+
+            <a href="#cta" class="btn btn-primary btn-block">Pilih Paket Pro</a>
+          </div>
+
+          <!-- Enterprise Plan -->
+          <div class="pricing-card">
+            <div>
+              <h3 class="pricing-plan-name">Enterprise</h3>
+              <p class="pricing-plan-desc">Solusi menyeluruh dengan arsitektur penuh, integrasi API, dan dukungan tim insinyur khusus.</p>
+
+              <div class="pricing-price-box">
+                <span class="pricing-currency">Rp</span>
+                <span class="pricing-amount" id="price-enterprise">999rb</span>
+                <span class="pricing-period">/bulan</span>
+              </div>
+
+              <ul class="pricing-features-list">
+                <li class="feature-item">
+                  <svg class="feature-icon check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Semua Fitur di Paket Professional
+                </li>
+                <li class="feature-item">
+                  <svg class="feature-icon check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Aplikasi Web Dinamis &amp; Backend API
+                </li>
+                <li class="feature-item">
+                  <svg class="feature-icon check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Integrasi Payment Gateway &amp; Auth System
+                </li>
+                <li class="feature-item">
+                  <svg class="feature-icon check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Audit Keamanan &amp; Performa Berkala
+                </li>
+                <li class="feature-item">
+                  <svg class="feature-icon check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Dedicated Account Manager &amp; 24/7 Priority SLA
+                </li>
+                <li class="feature-item">
+                  <svg class="feature-icon check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Garansi Maintenance &amp; Bug Fix 1 Tahun
+                </li>
+              </ul>
+            </div>
+
+            <a href="#cta" class="btn btn-outline btn-block">Hubungi Tim Penjualan</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         CALL TO ACTION (CTA) SECTION
+         ========================================================================== -->
+    <section class="section" id="cta">
+      <div class="container">
+        <div class="cta-wrapper">
+          <div class="cta-content">
+            <span class="section-tag" style="background-color: rgba(255,255,255,0.15); color: #93c5fd; border-color: rgba(255,255,255,0.2);">
+              Mulai Transformasi Digital
+            </span>
+
+            <h2 class="cta-title">Siap Mengakselerasi Pertumbuhan Bisnis Anda?</h2>
+
+            <p class="cta-desc">
+              Tinggalkan email Anda untuk mendapatkan sesi konsultasi strategi produk digital 30 menit secara gratis bersama tim ahli kami.
+            </p>
+
+            <form class="cta-form" id="cta-form">
+              <input type="email" class="cta-input" placeholder="Masukkan alamat email bisnis Anda..." required aria-label="Alamat Email">
+              <button type="submit" class="btn btn-white">
+                Dapatkan Konsultasi
+                <svg class="arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+              </button>
+            </form>
+
+            <div class="cta-badges">
+              <div class="cta-badge-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Konsultasi 100% Gratis
+              </div>
+              <div class="cta-badge-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Tanpa Komitmen Kontrak
+              </div>
+              <div class="cta-badge-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Respon dalam 1 Jam Kerja
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================================================
+       FOOTER SECTION
+       ========================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand Col -->
+        <div class="footer-brand">
+          <a href="#hero" class="brand-logo">
+            <div class="brand-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                <polyline points="2 17 12 22 22 17"></polyline>
+                <polyline points="2 12 12 17 22 12"></polyline>
+              </svg>
+            </div>
+            <span>Nexus<span class="accent">.</span></span>
+          </a>
+          <p class="footer-brand-desc">
+            Mitra pengembangan produk digital terpercaya. Kami memadukan estetika desain tingkat tinggi dengan arsitektur web modern yang handal.
+          </p>
+          <div class="footer-socials">
+            <a href="#" class="social-link" aria-label="Twitter / X">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="GitHub">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.1-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="LinkedIn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 8.76c.94 0 1.7-.76 1.7-1.7 0-.95-.76-1.71-1.7-1.71-.95 0-1.71.76-1.71 1.71 0 .94.76 1.7 1.71 1.7m1.39 9.74v-8.37H5.07v8.37h2.78z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <h4 class="footer-title">Navigasi</h4>
+          <ul class="footer-links">
+            <li><a href="#hero" class="footer-link">Beranda</a></li>
+            <li><a href="#gallery" class="footer-link">Portofolio</a></li>
+            <li><a href="#testimoni" class="footer-link">Testimoni Klien</a></li>
+            <li><a href="#pricing" class="footer-link">Paket Harga</a></li>
+            <li><a href="#cta" class="footer-link">Konsultasi</a></li>
+          </ul>
+        </div>
+
+        <!-- Services -->
+        <div>
+          <h4 class="footer-title">Layanan</h4>
+          <ul class="footer-links">
+            <li><a href="#gallery" class="footer-link">Web App &amp; SaaS</a></li>
+            <li><a href="#gallery" class="footer-link">Desain UI/UX</a></li>
+            <li><a href="#gallery" class="footer-link">Aplikasi Mobile</a></li>
+            <li><a href="#gallery" class="footer-link">Brand Identity</a></li>
+            <li><a href="#gallery" class="footer-link">Optimasi Kecepatan</a></li>
+          </ul>
+        </div>
+
+        <!-- Newsletter -->
+        <div>
+          <h4 class="footer-title">Berlangganan</h4>
+          <p class="footer-newsletter-text">
+            Dapatkan tips desain produk dan tren teknologi web mingguan langsung di email Anda.
+          </p>
+          <form class="footer-newsletter-form" id="newsletter-form">
+            <input type="email" class="footer-input" placeholder="Email Anda..." required aria-label="Email untuk Newsletter">
+            <button type="submit" class="btn btn-primary btn-sm">Kirim</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Bottom bar -->
+      <div class="footer-bottom">
+        <p>&copy; 2026 Nexus Digital Studio. Seluruh hak cipta dilindungi.</p>
+        <div style="display: flex; gap: 20px;">
+          <a href="#" class="footer-link">Kebijakan Privasi</a>
+          <a href="#" class="footer-link">Syarat &amp; Ketentuan</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       MODAL LIGHTBOX (GALLERY VIEWER)
+       ========================================================================== -->
+  <div class="modal-overlay" id="gallery-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-container">
+      <div class="modal-header">
+        <h3 class="modal-title" id="modal-title">Project Showcase</h3>
+        <button class="modal-close-btn" id="modal-close" aria-label="Tutup Dialog">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-image-wrapper">
+          <img id="modal-image" src="" alt="Pratinjau Proyek">
+        </div>
+        <div class="modal-tags">
+          <span class="badge badge-primary" id="modal-category">Kategori</span>
+        </div>
+        <p class="modal-desc" id="modal-description" style="margin-top: 12px;">
+          Deskripsi lengkap proyek akan tampil di sini.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       TOAST NOTIFICATION
+       ========================================================================== -->
+  <div class="toast-container">
+    <div class="toast" id="toast-notification">
+      <div class="toast-icon">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"></polyline></svg>
+      </div>
+      <span id="toast-message">Pesan notifikasi berhasil.</span>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       SCROLL TO TOP BUTTON
+       ========================================================================== -->
+  <button class="scroll-top" id="scroll-top" aria-label="Kembali ke Atas Halaman">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="19" x2="12" y2="5"></line><polyline points="5 12 12 5 19 12"></polyline></svg>
+  </button>
+
+  <!-- Scripts -->
+  <script src="scripts/pricing.js"></script>
+  <script src="scripts/gallery.js"></script>
+  <script src="scripts/main.js"></script>
+</body>
+</html>
