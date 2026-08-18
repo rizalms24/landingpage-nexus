@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <circle cx="50" cy="50" r="50" fill="#ecfdf5"/>
+  <!-- Head & Short modern hair with glasses -->
+  <circle cx="50" cy="44" r="22" fill="#fed7aa"/>
+  <path d="M 28 32 C 30 18, 70 18, 72 32 C 60 22, 40 22, 28 32 Z" fill="#047857"/>
+  <!-- Glasses -->
+  <rect x="36" y="38" width="12" height="10" rx="3" fill="none" stroke="#0f172a" stroke-width="2"/>
+  <rect x="52" y="38" width="12" height="10" rx="3" fill="none" stroke="#0f172a" stroke-width="2"/>
+  <line x1="48" y1="42" x2="52" y2="42" stroke="#0f172a" stroke-width="2"/>
+  <!-- Eyes inside glasses -->
+  <circle cx="42" cy="43" r="2" fill="#0f172a"/>
+  <circle cx="58" cy="43" r="2" fill="#0f172a"/>
+  <!-- Smile -->
+  <path d="M 45 54 Q 50 58, 55 54" fill="none" stroke="#0f172a" stroke-width="2" stroke-linecap="round"/>
+  <!-- Body / Emerald Sweater -->
+  <path d="M 20 95 C 20 70, 80 70, 80 95 Z" fill="#059669"/>
+  <circle cx="50" cy="74" r="4" fill="#10b981"/>
+</svg>

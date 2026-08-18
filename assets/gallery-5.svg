@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="aiBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="aiGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#aiBg)"/>
+  
+  <g transform="translate(60, 45)">
+    <rect width="480" height="310" rx="16" fill="#0f172a" stroke="#1e293b" stroke-width="1.5"/>
+    
+    <!-- AI Interface Header -->
+    <rect width="480" height="44" rx="16" fill="#1e293b"/>
+    <circle cx="25" cy="22" r="5" fill="#38bdf8"/>
+    <text x="40" y="26" fill="#f8fafc" font-family="sans-serif" font-size="12" font-weight="bold">SYNAPSE AI CREATIVE</text>
+    
+    <!-- Left AI Canvas -->
+    <rect x="20" y="60" width="280" height="180" rx="10" fill="#020617" stroke="#334155" stroke-width="1"/>
+    
+    <!-- Vector Art / Neural Network Mesh in Canvas -->
+    <path d="M 60 150 Q 140 80, 220 150 T 300 130" fill="none" stroke="url(#aiGlow)" stroke-width="3"/>
+    <circle cx="60" cy="150" r="6" fill="#38bdf8"/>
+    <circle cx="140" cy="115" r="8" fill="#818cf8"/>
+    <circle cx="220" cy="150" r="6" fill="#38bdf8"/>
+    <circle cx="270" cy="135" r="7" fill="#818cf8"/>
+
+    <!-- Right Controls -->
+    <rect x="315" y="60" width="145" height="180" rx="10" fill="#1e293b"/>
+    <text x="330" y="85" fill="#94a3b8" font-family="sans-serif" font-size="10" font-weight="bold">PARAMETERS</text>
+    <rect x="330" y="98" width="115" height="6" rx="3" fill="#334155"/>
+    <rect x="330" y="98" width="80" height="6" rx="3" fill="#38bdf8"/>
+
+    <text x="330" y="125" fill="#94a3b8" font-family="sans-serif" font-size="10" font-weight="bold">SAMPLING STEPS</text>
+    <rect x="330" y="138" width="115" height="6" rx="3" fill="#334155"/>
+    <rect x="330" y="138" width="95" height="6" rx="3" fill="#818cf8"/>
+
+    <rect x="330" y="190" width="115" height="32" rx="8" fill="#2563eb"/>
+    <text x="387" y="210" fill="#ffffff" font-family="sans-serif" font-size="10" font-weight="bold" text-anchor="middle">Generate</text>
+
+    <!-- Bottom Prompt Bar -->
+    <rect x="20" y="250" width="440" height="42" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+    <text x="35" y="275" fill="#e2e8f0" font-family="sans-serif" font-size="11">Prompt: "Futuristic digital art workstation, ultra HD..."</text>
+  </g>
+</svg>

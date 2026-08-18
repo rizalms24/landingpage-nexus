@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <circle cx="50" cy="50" r="50" fill="#fef3c7"/>
+  <!-- Head & Long Hair -->
+  <path d="M 24 35 C 24 15, 76 15, 76 35 C 78 65, 76 80, 72 85 C 68 85, 68 55, 68 55 C 68 55, 32 55, 32 55 C 32 55, 32 85, 28 85 C 24 80, 22 65, 24 35 Z" fill="#b45309"/>
+  <circle cx="50" cy="44" r="21" fill="#fde047"/>
+  <circle cx="50" cy="44" r="20" fill="#ffedd5"/>
+  <!-- Eyes -->
+  <circle cx="43" cy="44" r="2.5" fill="#0f172a"/>
+  <circle cx="57" cy="44" r="2.5" fill="#0f172a"/>
+  <!-- Smile -->
+  <path d="M 45 54 Q 50 58, 55 54" fill="none" stroke="#e11d48" stroke-width="2" stroke-linecap="round"/>
+  <!-- Shirt -->
+  <path d="M 22 95 C 22 72, 78 72, 78 95 Z" fill="#0f172a"/>
+  <circle cx="50" cy="74" r="3" fill="#f59e0b"/>
+</svg>
